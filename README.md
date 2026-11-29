@@ -1,4 +1,4 @@
-# Space Travel Calculator
+# Space Travel Manager
 
 ![STC - Made with Clipchamp](https://github.com/user-attachments/assets/15b1e03a-57a7-491f-bd4f-ec94dbfa9e68)
 
